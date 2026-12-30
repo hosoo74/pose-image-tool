@@ -3,5 +3,5 @@ input/
 skeletons.zip
 .ipynb_checkpoints/
 skeletons/
-results/
+results*/
 results*.zip
